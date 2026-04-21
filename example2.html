@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="example2.css">
+</head>
+<body class="light">
+    <button onclick="console.log('button was clicked')">Click me</button>
+    <button ondblclick="console.log('button was double clicked')">Double Click me</button>
+    <button onmouseover="console.log('mouse is over the button')">Mouse Over me</button>
+
+    
+    <div onmouseover="this.style.width='200px'; this.style.height='200px'; this.style.backgroundColor='lightblue'; this.style.display='flex'; this.style.alignItems='center'; this.style.justifyContent='center';" onmouseout="this.style.width='auto'; this.style.height='auto'; this.style.backgroundColor='white';">
+        <p> box</p> 
+    </div>
+
+    <div class ="box2">
+        Box2
+    </div>
+    <button id="btn">Click me for alert</button>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" placeholder="Enter your name" oninput="console.log('input value changed: ' + this.value)">
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Enter your email" oninput="console.log('email value changed: ' + this.value)">
+        <input type="submit" value="Submit">
+    </form>
+
+
+    <p class="para">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque, perferendis.</p>
+
+    <button class="toggle">dark</button>
+    <button class="toggle2">light</button>
+
+    <button class="mode">Mode</button><br>
+    <br>
+
+    <password>password</password>
+    <input type="text" id="password" required>
+    <p class="message">password must be 8+ characters</p>
+
+    
+
+
+    <script src="example2.js"></script>
+</body>
+</html>

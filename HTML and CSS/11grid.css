@@ -1,0 +1,40 @@
+.container{
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "menu content"
+        "footer footer";
+    
+    grid-template-columns: 1fr 3fr;
+    gap: 5px;
+    padding:1px;
+}
+
+.container div{
+    padding: 20px;
+}
+
+
+.header{
+    background-color:#FFFDF1;
+    text-align: center;
+    grid-area: header;
+}
+
+.menu{
+    background-color:#FFCE99;
+    text-align: center;
+    grid-area: menu;
+}
+
+.content{
+    background-color:#FF9644;
+    text-align: center;
+    grid-area: content;
+}
+
+.footer{
+    background-color: #562F00;
+    text-align: center;
+    grid-area: footer;
+}

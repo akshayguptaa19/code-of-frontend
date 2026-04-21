@@ -1,0 +1,106 @@
+.size{
+    border: 1px solid black;
+    text-align:center;
+    align-content: center;
+
+    padding-bottom: 30px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    height: 15px;
+    width: 40px;
+}
+
+.container{
+    border: 2px solid black;
+    width: 300px;
+    border-radius: 40px;
+    text-align: center;
+    padding: 5px;
+}
+
+#main{
+    display: grid;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+
+}
+
+#sizes{
+    display: grid;
+    display: flex;
+    align-content: center;
+    text-align: center;
+
+}
+
+img{
+    border-radius: 25px;
+}
+
+#s{
+    padding-right: 180px;
+}
+
+#c{
+    padding-right: 180px;
+}
+
+
+#c1{
+    border:1px solid black;
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color: blue;
+}
+
+#c2{
+    border:1px solid black;
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color:aqua;
+}
+
+#c3{
+    border:1px solid black;
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color:red;
+}
+
+#c4{
+    border:1px solid black;
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color:orange;
+}
+
+.ca{
+    display: grid;
+    display: flex;
+    gap: 7px;
+    padding: 10px;
+}
+
+#qty{
+    padding-right: 180px;
+}
+
+#button{
+    border: 2px solid black;
+    height: 30px;
+    width: 70px;
+
+    background-color: greenyellow;
+    margin-left:140px;
+
+    border-radius: 5dvi;
+}
+
+#price{
+    padding-right: 180px;
+}

@@ -1,0 +1,72 @@
+body{
+    background-color:lightgoldenrodyellow;
+}
+
+h1{
+    color:blue;
+}
+
+#heading2{
+    color:red;
+}
+
+#heading3{
+    color:orange;
+}
+
+#heading4{
+    color:purple;
+}
+
+
+em{
+    color:green;
+}
+/* kbd{
+    background-color:lightgray;
+} */
+input[type="text"]{
+    border: 2px solid blue;
+    padding: 5px;
+}
+input[type="submit"]{
+    
+    background-color:darkgreen;
+    color: red;
+
+    border-radius: 50px;
+    border:none;
+    padding: 10px 20px;
+    cursor:pointer;
+}
+input[type="submit"]:hover{
+    color:white;
+}
+
+form{
+    background-color:cadetblue;
+    text-align: center;
+    padding-top: 30px;
+    margin-left: 100px;
+}
+
+#div1{
+    background-color:white;
+    text-align: center;
+    padding-top: 10px;
+    border-radius: 50px;
+    width: 500px;
+    margin-left: 100px;
+}
+
+button{
+    background-color:blue;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+
+    color: white
+}
+
+

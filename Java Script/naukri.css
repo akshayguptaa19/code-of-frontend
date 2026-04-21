@@ -1,0 +1,119 @@
+.parent{
+    display: flex;
+    gap: 60px;
+}
+
+.navi{
+    background-color: white;
+}
+
+.searchAndicon{
+    display: flex;
+    gap:px;
+    margin-top: 13px;
+
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+.icon{
+    margin-top: 8px;
+}
+
+.ak{
+    display: flex;
+    gap: 30px;
+}
+
+.naukri360{
+    border: 1px solid black;
+    width: 100px;
+    border-radius: 30px;
+    text-align: center;
+    align-items: center;
+    height: 35px;
+    padding-top: 5px;
+    margin-top: 10px;
+}
+
+
+.bell{
+    margin-top: 10px;
+}
+
+
+.searchAndicon img{
+    padding-right: 10px;
+}
+
+.below{
+    background-color: whitesmoke;
+    height: 1000px;
+    margin-top: 20px;
+}
+
+.detail{
+    border: 2px solid black;
+    height: 600px;
+    width: 300px;
+}
+
+.circle{
+    border: 1px solid grey;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-left:90px ;
+    margin-top: 12px;
+}
+.name{
+    margin-left: 75px;
+}
+
+.missing{
+    background-color: lightpink;
+    border: 1px solid black;
+    height: 180px;
+    width: 250px;
+    margin-left: 25px;
+}
+
+.textSider{
+    margin-left: 30px;
+}
+
+.line{
+    display: flex;
+    gap:25px;
+}
+
+.middle{
+    background-color: whitesmoke;
+    /* border: 1px solid black; */
+    height: 600px;
+    width: 600px;
+}
+
+.DI{
+    background-color: white;
+    border: 1px solid black; 
+    border-radius: 30px;
+    height: 280px;
+}
+.view{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 30px;
+
+    height: 280px;
+    margin-top: 40px;
+}
+
+
+.mainBn{
+    display: flex;
+    gap: 25px;
+    margin-left: 20px;
+}
+
+

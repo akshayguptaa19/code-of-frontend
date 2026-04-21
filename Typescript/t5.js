@@ -1,0 +1,11 @@
+let name = "john";
+console.log(name);
+let age = 20;
+console.log(age);
+let ispass = true;
+console.log(ispass);
+let bignum = 1234567898989n;
+console.log(bignum);
+let notassigned = undefined;
+console.log(notassigned);
+export {};

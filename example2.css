@@ -1,0 +1,19 @@
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dark{
+    background-color:beige;
+    color:black;
+}
+
+.light{
+    background-color:cyan;
+    color: black;
+}
+

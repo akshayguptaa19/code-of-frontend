@@ -1,0 +1,87 @@
+.main{
+    border:3px solid black;
+    border-radius: 20%;
+    height:500px;
+    width: 500px;
+
+    background-color:#6A89A7;
+
+    justify-content: center;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.child{
+    margin-top: 50px;
+    margin-left: 20px;
+    border: 1px solid black;
+    border-radius: 30px;
+    height: 150px;
+    width: 200px;
+    background-color:#82CCDD;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    font-size: 30px
+}
+
+.add{
+    margin-top: 90px;
+    height: 50px;
+    width: 100px;
+    background-color: #3849;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+.parent{
+    margin-top: 40px;
+    background-color: #82CCDD;
+    border: 2px solid black;
+    height: 500px;
+    width: 320px;
+    align-content: center;
+    display: grid;
+    justify-content: center;
+}
+
+.form{
+    border:2px solid black;
+    height: 430px;
+    width: 250px;
+    margin-left: 0px;
+    background-color:aqua;
+}
+
+.q{
+    border: 2px solid black;
+    border-radius: 30%;
+    height:50px;
+    width: 100px;
+    background-color:lightgreen;
+
+    margin-top: 230px;
+    margin-left: 40px;
+}
+
+#list{
+    text-align: center;
+}
+
+#task{
+    text-align: center;
+    margin-top: 10px;
+    margin-right: 60px;
+}
+
+#cart{
+    border: 2px solid black;
+    height: 250px;
+    width: 250px;
+    background-color:cadetblue;
+}
+
+#Text{
+    text-align: center;
+}

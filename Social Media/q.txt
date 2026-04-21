@@ -1,0 +1,13 @@
+<!-- create a mini social media-style comment section where users can interact just like on platforms such as instagram or Facebook. -->
+
+<!-- build an interactive UI using HTML,CSS and Javascript that allow user to:
+ post a new comment
+ Like a comment (with live count update)
+ Reply to a comment
+ Edit comments and replies 
+ Delete comments and replies
+Ai integration 
+When a user posts a comment, Ai Suggests replies:
+    "thanks for sharing"
+    "Can you explain more"
+    "i agree with you" -->   

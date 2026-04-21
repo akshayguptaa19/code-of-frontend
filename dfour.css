@@ -1,0 +1,41 @@
+body{
+    background-color:beige;
+}
+
+h1{
+    background-color:bisque;
+}
+
+#first{
+    text-align: center;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 50%;
+    text-align: center;
+    align-content: center;
+    font-size: 50px;
+    
+    background-color:lightblue;
+}
+
+#container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.para{
+    color:blueviolet;
+    font-size: medium;
+}
+
+.npara{
+    text-decoration: lawngreen;
+}
+
+.pi{
+    background-color: antiquewhite;
+}
